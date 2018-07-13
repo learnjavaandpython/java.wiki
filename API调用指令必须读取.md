@@ -1,4 +1,3 @@
-@@ -0,0 +1,93 @@
 # API Invocation Instruction
 1. All requests based on the Https protocol should set the request header information Content-Type as:'application/json’. 
 2. All input and output data are in JSON format.
