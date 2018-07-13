@@ -1,6 +1,5 @@
 HTTP API介绍
-
-API调用指令必须读取
+[API调用指令必读](https://github.com/learnjavaandpython/java/wiki/API%E8%B0%83%E7%94%A8%E6%8C%87%E4%BB%A4%E5%BF%85%E9%A1%BB%E8%AF%BB%E5%8F%96)
 
 代码错误描述
 
